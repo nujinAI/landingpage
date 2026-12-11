@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: ['./node_modules/flowbite.{js,ts}'],
   theme: {
     extend: {
@@ -7,7 +8,11 @@ module.exports = {
         primary: '#843bd7',
       },
       fontFamily: {
-        primary: ['Inter'],
+        primary: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        rubik: ['"Plus Jakarta Sans"', 'Rubik', 'sans-serif'],
       },
       animation: {
         'text-slide': 'text-slide 5.5s infinite',

@@ -37,15 +37,15 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'NujinAI — Universal Quantitative Trading Engine as an Agent Skill',
+      title: 'NujinAI — Institutional Finance, Built for Everyone',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           hid: 'description',
           name: 'description',
-          content: 'Empower autonomous AI agents to discover market anomalies, engineer battle-tested strategies, and deploy reliable trading bots — 100% on CPU.'
-        }
+          content: 'NujinAI bridges the gap between everyday people and institutional finance with an open-source A-to-Z AI framework for protecting and growing capital.',
+        },
       ],
       link: [
         {
