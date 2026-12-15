@@ -40,16 +40,16 @@
                 : 'glass-surface-light text-emerald-700 border-slate-900/10'"
             >
               <span class="w-2 h-2 rounded-full nujin-gradient-bg inline-block" />
-              <span>Open Source &middot; 100% Free &middot; A-to-Z Framework</span>
+              <span>Open Source &middot; 100% Free &middot; Runs on Your CPU</span>
             </div>
 
             <h1
               class="font-display font-extrabold tracking-tight leading-[1.04] text-4xl sm:text-6xl lg:text-7xl"
               :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'"
             >
-              Institutional finance.
+              Markets aren&rsquo;t a casino.
               <span class="block nujin-gradient-text mt-1">
-                Built for everyone.
+                You just need a protocol.
               </span>
             </h1>
 
@@ -57,9 +57,9 @@
               class="text-base sm:text-xl leading-relaxed max-w-xl"
               :class="sectionIsDark(0) ? 'text-slate-300' : 'text-slate-600'"
             >
-              People don’t lose money in financial markets because markets are impossible—they lose because they lack institutional tools, routines, and processes.
+              Most people lose money trading because they&rsquo;re guessing&mdash;not because markets are unbeatable.
               <strong :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'">NujinAI</strong>
-              bridges that gap with an A-to-Z framework designed to protect capital first and grow it systematically.
+              turns any AI agent into an A-to-Z trading system that learns your rules, builds real strategies, stress-tests them ruthlessly, and protects your capital first.
             </p>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-2">
@@ -78,7 +78,7 @@
                   ? 'glass-surface-dark text-white hover:bg-white/10'
                   : 'glass-surface-light text-slate-900 hover:bg-white'"
               >
-                <span>Watch the story</span>
+                <span>See how it works</span>
               </a>
 
               <a
@@ -98,10 +98,10 @@
                 :class="sectionIsDark(0) ? 'text-slate-400' : 'text-slate-500'"
               >
                 <span class="w-4 h-[1px] bg-current opacity-50" />
-                Scroll to move through the visual story
+                Scroll through the protocol
               </span>
               <span :class="sectionIsDark(0) ? 'text-slate-500' : 'text-slate-400'">
-                Research &amp; educational use only &mdash; not investment advice.
+                Open-source research &amp; education &mdash; not financial advice.
               </span>
             </div>
           </div>
@@ -131,7 +131,7 @@
               class="text-base sm:text-lg leading-relaxed"
               :class="sectionIsDark(1) ? 'text-slate-300' : 'text-slate-600'"
             >
-              Everyday investors enter the same markets as major funds—with none of the safety rails. Scroll deeper into the noise to see why unmanaged trading breaks accounts, and what changes across the threshold.
+              You&rsquo;re trading the same markets as hedge funds&mdash;without their safety rails. Here is the difference between guessing and running a real protocol.
             </p>
           </div>
 
@@ -154,16 +154,16 @@
                 class="font-display font-bold text-xl sm:text-2xl mb-4"
                 :class="sectionIsDark(1) ? 'text-white' : 'text-slate-950'"
               >
-                Retail guesswork
+                Trading by gut feel
               </h3>
               <ul
                 class="space-y-3 text-sm leading-relaxed"
                 :class="sectionIsDark(1) ? 'text-slate-300' : 'text-slate-600'"
               >
-                <li>&bull; Hand-drawn lines and lagging indicators that look convincing only in hindsight.</li>
-                <li>&bull; Spreads, fees, and slippage ignored until real capital begins bleeding.</li>
-                <li>&bull; Emotional overrides and oversized bets after a winning or losing streak.</li>
-                <li>&bull; No blind testing—strategies simply memorize past charts and fail tomorrow.</li>
+                <li>&bull; Chasing lines and indicators that only look obvious in hindsight.</li>
+                <li>&bull; Ignoring spreads, fees, and slippage until they quietly bleed the account.</li>
+                <li>&bull; Sizing up after a win, revenge-trading after a loss.</li>
+                <li>&bull; Testing on the same data you tuned on&mdash;so it looks great yesterday and breaks tomorrow.</li>
               </ul>
             </div>
           </div>
@@ -176,7 +176,7 @@
             >
               <div class="flex items-center justify-between mb-5">
                 <span class="text-xs font-mono uppercase tracking-wider nujin-gradient-text font-semibold">
-                  Across the Threshold &middot; The NujinAI Bridge
+                  Across the Threshold &middot; The NujinAI Protocol
                 </span>
                 <span class="w-2.5 h-2.5 rounded-full nujin-gradient-bg" />
               </div>
@@ -184,16 +184,16 @@
                 class="font-display font-bold text-xl sm:text-2xl mb-4"
                 :class="sectionIsDark(1) ? 'text-white' : 'text-slate-950'"
               >
-                What professional profits actually require
+                Trading by protocol
               </h3>
               <ul
                 class="space-y-3 text-sm leading-relaxed"
                 :class="sectionIsDark(1) ? 'text-slate-300' : 'text-slate-600'"
               >
-                <li>&bull; Hard risk caps locked in code before a single trade is considered.</li>
-                <li>&bull; Real trading costs and market friction baked into every simulation.</li>
-                <li>&bull; Blind unseen-data testing plus 8 adversarial survival checks.</li>
-                <li>&bull; Risk-free live paper trading first—built at minimum to stop losses, and earn systematically.</li>
+                <li>&bull; Your risk limits are locked in code before a single trade is ever explored.</li>
+                <li>&bull; Real fees, spreads, and slippage are baked into every simulation.</li>
+                <li>&bull; Every idea faces unseen future data and 8 brutal stress tests&mdash;fragile ones get killed automatically.</li>
+                <li>&bull; Live paper trading runs first. Protect capital as the floor; grow verified edges from there.</li>
               </ul>
             </div>
           </div>
@@ -214,11 +214,11 @@
                 <span>02 &middot; On the Surface</span>
               </div>
               <h2 class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08] text-slate-950">
-                Describe your goal.
-                <span class="block nujin-gradient-text mt-1">Skip the complexity.</span>
+                Just say what you want.
+                <span class="block nujin-gradient-text mt-1">The agent runs the process.</span>
               </h2>
               <p class="text-base sm:text-lg leading-relaxed text-slate-600">
-                No quant degree or manual coding needed. Tell your AI agent what kind of trading or investing you want in plain English—NujinAI translates it into strict risk limits and handles the full workflow.
+                You don&rsquo;t need to code, know quant math, or even like trading. On first run, NujinAI interviews you about your goals and risk limits&mdash;then handles research, testing, and paper trading from plain English.
               </p>
             </div>
 
@@ -281,11 +281,11 @@
                 <span>03 &middot; Under the Hood</span>
               </div>
               <h2 class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08] text-white">
-                Inside the engine.
-                <span class="block nujin-gradient-text mt-1">Noise becomes structure.</span>
+                Simple on top.
+                <span class="block nujin-gradient-text mt-1">Institutional underneath.</span>
               </h2>
               <p class="text-base sm:text-lg leading-relaxed text-slate-300">
-                Beneath the effortless surface runs a disciplined, reproducible pipeline—separating real repeatable market structure from dangerous hindsight illusions.
+                Behind the plain-English interface runs a strict 3-pillar quant pipeline&mdash;combining causal feature engineering, blind out-of-sample isolation, and automated failure autopsies.
               </p>
             </div>
 
@@ -329,14 +329,14 @@
         <div class="max-w-6xl mx-auto w-full space-y-10">
           <div class="max-w-2xl mx-auto text-center space-y-4">
             <span class="text-xs font-mono uppercase tracking-[0.2em] nujin-gradient-text font-semibold">
-              04 &middot; Adversarial Stress Testing
+              04 &middot; The 8 Cynic Gates
             </span>
             <h2 class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08] text-white">
-              Eight gates.
-              <span class="nujin-gradient-text">Zero illusions.</span>
+              Eight stress gates.
+              <span class="nujin-gradient-text">No fragile edges survive.</span>
             </h2>
             <p class="text-base sm:text-lg leading-relaxed text-slate-300">
-              Before any strategy reaches live paper trading, NujinAI actively tries to break it across eight independent stress tests. Fragile ideas fail and get discarded automatically.
+              Before any strategy can touch paper trading, NujinAI actively tries to break it across 8 institutional falsification tests. Fail one, and it&rsquo;s discarded.
             </p>
           </div>
 
@@ -383,20 +383,20 @@
           <div class="max-w-2xl space-y-10">
             <div class="space-y-4">
               <span class="text-xs font-mono uppercase tracking-[0.2em] nujin-gradient-text font-semibold">
-                05 &middot; What You Can Expect
+                05 &middot; What to Expect
               </span>
               <h2
                 class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08]"
                 :class="sectionIsDark(5) ? 'text-white' : 'text-slate-950'"
               >
                 Protect capital first.
-                <span class="block nujin-gradient-text mt-1">Grow with discipline.</span>
+                <span class="block nujin-gradient-text mt-1">Compound what survives.</span>
               </h2>
               <p
                 class="text-base sm:text-lg leading-relaxed"
                 :class="sectionIsDark(5) ? 'text-slate-300' : 'text-slate-600'"
               >
-                No magic-profit promises. Instead, NujinAI gives you an institutional routine built at minimum to stop losing money—and to systematically compound verified edges over time.
+                No &ldquo;get rich quick&rdquo; promises. NujinAI gives you a repeatable protocol built to stop you from losing money first&mdash;and systematically grow verified edges over time.
               </p>
             </div>
 
@@ -496,19 +496,19 @@
         <div class="max-w-6xl mx-auto w-full space-y-12">
           <div class="max-w-2xl mx-auto text-center space-y-4">
             <span class="text-xs font-mono uppercase tracking-[0.2em] nujin-gradient-text font-semibold">
-              06 &middot; The NujinAI Ecosystem
+              06 &middot; The Ecosystem
             </span>
             <h2
               class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08]"
               :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
             >
-              One core. Five horizons.
+              One engine. Five horizons.
             </h2>
             <p
               class="text-base sm:text-lg leading-relaxed"
               :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
             >
-              From a universal skill for any AI coding agent today, to dedicated agents, native desktop cockpits, hardened OS environments, and portable hardware.
+              Start with a universal skill in your AI agent today&mdash;scaling toward a dedicated agent, desktop cockpit, hardened OS, and portable hardware.
             </p>
           </div>
 
@@ -573,13 +573,13 @@
                   class="font-display font-bold tracking-tight text-2xl sm:text-4xl"
                   :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
                 >
-                  Launch in 60 seconds.
+                  Up and running in 60 seconds.
                 </h2>
                 <p
                   class="text-sm leading-relaxed"
                   :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
                 >
-                  Runs locally on standard CPU hardware. Add NujinAI as a universal skill to your favorite AI agent, or run our dedicated NujinAgent with a built-in WebUI.
+                  Runs locally on CPU. Add <span class="font-mono">nujinSkills</span> to your favorite AI agent, or launch the dedicated NujinAgent with a built-in WebUI.
                 </p>
               </div>
 
@@ -682,7 +682,7 @@
                   Ask in plain English and run live paper trading in the background (even auto-restarting after reboots) before touching real capital.
                 </p>
                 <div class="p-3 rounded-xl bg-slate-950 text-cyan-300 font-mono text-[11px] italic">
-                  &ldquo;Build a Gold day-trading strategy with MDD &lt; 2.5% and start it in paper mode.&rdquo;
+                  &ldquo;Let&rsquo;s set up my trader profile, study Gold, and paper-trade a strategy under 2.5% max drawdown.&rdquo;
                 </div>
               </div>
             </div>
@@ -788,13 +788,13 @@
               class="font-display font-bold tracking-tight text-3xl sm:text-5xl max-w-2xl mx-auto leading-[1.1]"
               :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
             >
-              Join the bridge to accessible finance.
+              Finance shouldn&rsquo;t be gated.
             </h2>
             <p
               class="text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"
               :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
             >
-              No courses, no paywalls, no upsells. Built openly with the community—and every merged contributor is credited right here.
+              No courses. No paywalls. No upsells. Just an open-source protocol built with the community&mdash;every merged contributor is credited below.
             </p>
 
             <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
@@ -1007,32 +1007,32 @@ const activeGoalIndex = ref(0);
 const goalPresets = [
   {
     label: 'Prop-Firm Day Trading',
-    prompt: 'Build a Gold day-trading strategy with a strict 2.5% maximum drawdown and start paper trading.',
+    prompt: 'Study Gold (XAUUSD) across recent months and weeks, build a day-trading strategy under a 2.5% max drawdown, and start it in paper mode.',
     specs: [
       { label: 'Timeframe', value: '5m – 15m' },
       { label: 'Risk Cap', value: 'Max 2.5% DD' },
-      { label: 'Fees & Slippage', value: 'Included' },
-      { label: 'Launch Mode', value: 'Paper First' },
+      { label: 'Costs', value: 'Fees & Slippage' },
+      { label: 'Mode', value: 'Paper First' },
     ],
   },
   {
-    label: 'Macro Swing Investing',
-    prompt: 'Create a multi-day trend & regime strategy across equity indices with steady equity growth.',
+    label: 'Hands-Off Swing',
+    prompt: 'Learn my risk profile, find repeatable multi-day setups on major indices, and only trade when conditions hold across market cycles.',
     specs: [
       { label: 'Timeframe', value: '4h – 1D' },
-      { label: 'Risk Cap', value: 'Adaptive Stops' },
-      { label: 'Cycle Check', value: 'Bull / Bear / Flat' },
-      { label: 'Launch Mode', value: 'Supervised' },
+      { label: 'Stops', value: 'Dynamic Ratchet' },
+      { label: 'Regimes', value: 'Bull / Bear / Flat' },
+      { label: 'Mode', value: 'Paper First' },
     ],
   },
   {
-    label: 'Precision Scalping',
-    prompt: 'Design a short-horizon intraday system that only enters when expected profit clears real fees.',
+    label: 'Crypto Systematic',
+    prompt: 'Profile BTCUSDT across timeframes, keep only setups that easily clear exchange fees, and battle-test before deploying.',
     specs: [
-      { label: 'Timeframe', value: '1m – 5m' },
+      { label: 'Timeframe', value: '15m – 1h' },
       { label: 'Fee Filter', value: 'Cost ≤ 10% Stop' },
-      { label: 'Noise Test', value: 'Jitter Verified' },
-      { label: 'Launch Mode', value: 'Paper First' },
+      { label: 'Stress', value: '8 Cynic Gates' },
+      { label: 'Mode', value: 'Paper First' },
     ],
   },
 ];
@@ -1041,108 +1041,108 @@ const activeGoal = computed(() => goalPresets[activeGoalIndex.value]);
 const engineStages = [
   {
     step: 'STAGE 01',
-    tag: 'Hard Boundaries',
-    title: 'Your risk limits lock in first',
-    description: 'Drawdown ceilings, position limits, and account rules become unbreakable code boundaries before any strategy is explored.',
-    guarantee: 'Never gambles beyond your defined rules',
+    tag: 'Trader & Market Profile',
+    title: 'Learns your rules & market physics',
+    description: 'Captures your drawdown ceiling, broker limits, and sessions in trader_profile.md, then studies candidate markets across Months → Weeks → Recent Tape into a compounding market_journal.md.',
+    guarantee: 'Fractional risk sizing — zero hardcoded lots',
   },
   {
     step: 'STAGE 02',
-    tag: 'Zero Hindsight Bias',
-    title: 'Real history sealed behind a wall',
-    description: 'A full third of market history is locked away as an unseen final exam—so strategies cannot memorize past charts and fail live.',
-    guarantee: 'Verified only on data never seen in training',
+    tag: '66.7 / 33.3 Blind Split',
+    title: 'Strict causality & sealed Blind OOS',
+    description: 'Research stays locked to the first 66.7% In-Sample slice. A prefix-invariance pre-flight catches lookahead bias before the untouched 33.3% Blind Out-of-Sample exam is ever opened.',
+    guarantee: 'Zero lookahead · 5-slice sub-era invariance',
   },
   {
     step: 'STAGE 03',
-    tag: 'Multi-Scale Structure',
-    title: 'Reads raw price, not retail guesses',
-    description: 'Breaks raw price and volume behavior into clean multi-timeframe components to uncover repeatable edges rather than subjective indicators.',
-    guarantee: '130+ structured market features scanned on CPU',
+    tag: 'Trade-Management First',
+    title: 'Causal primitives & structural exits',
+    description: 'Signal-agnostic—201 TA-Lib indicators, causal market structure, 103-coordinate feature basis, or custom plugins—paired with structural invalidation, dynamic stop ratcheting, and EOD exits.',
+    guarantee: 'Runs 100% locally on standard CPU',
   },
   {
     step: 'STAGE 04',
-    tag: 'All-Weather Proof',
-    title: 'Must survive every market cycle',
-    description: 'Ideas built only for a bull run get tossed out. Patterns must hold steady across rallies, crashes, and quiet sideways regimes.',
-    guarantee: 'Consistent across historical eras & conditions',
+    tag: 'Auto-Autopsy Loop',
+    title: 'Rejects fast, learns automatically',
+    description: 'When a strategy fails any gate, the engine runs an In-Sample autopsy to diagnose why, logs the lesson to your market journal, and refines—without ever peeking at Blind OOS.',
+    guarantee: 'Verbatim audit logs · zero silent fallbacks',
   },
 ];
 
 const stressGates = [
   {
     num: '01',
-    title: 'No Lucky Flukes',
+    title: 'Deflated Sharpe Ratio',
     threshold: 'DSR ≥ 0.95',
-    summary: 'Penalizes trial multiplicity so random statistical luck can never pass as real skill.',
-    method: 'Deflated Sharpe Audit',
+    summary: 'Penalizes selection bias and trial multiplicity (López de Prado) so statistical luck can’t pose as alpha.',
+    method: 'Multiple-Testing Audit',
   },
   {
     num: '02',
-    title: 'No Fragile Settings',
-    threshold: '±10% Stable',
-    summary: 'Performance must stay steady if inputs nudge slightly—rejecting overfit needle-in-haystack peaks.',
-    method: 'Parameter Stability Surface',
+    title: 'Parameter Stability',
+    threshold: '< 30% Drop',
+    summary: 'Nudges parameters ±10% to kill overfitted “needle-in-a-haystack” cliffs.',
+    method: 'Stability Surface',
   },
   {
     num: '03',
-    title: 'Worst-Case Survival',
-    threshold: '1,000 Runs',
-    summary: 'Simulates a thousand shuffled losing streaks and tail shocks to contain ruin risk.',
-    method: 'Monte Carlo Stress',
+    title: 'Monte Carlo Stress',
+    threshold: 'MDD₉₉ ≤ 3%',
+    summary: 'Runs 1,000 shuffled equity paths to bound sequence risk and fat-tail ruin (Tail Ratio ≤ 2.5).',
+    method: '1,000-Run Resampling',
   },
   {
     num: '04',
-    title: 'Unseen Future Exam',
+    title: 'Walk-Forward CPCV',
     threshold: 'OOS ≥ 50%',
-    summary: 'Cross-tests chronological blocks never revealed during discovery to block curve-fitting.',
-    method: 'Walk-Forward CPCV',
+    summary: 'Combinatorially Purged Cross-Validation across non-contiguous blocks to prevent regime overfitting.',
+    method: 'Purged Cross-Validation',
   },
   {
     num: '05',
-    title: 'Every Market Weather',
-    threshold: '3 Regimes',
-    summary: 'Checks profitability across bull trends, downturns, and range-bound conditions.',
-    method: 'Regime Survival',
+    title: 'Regime Survival',
+    threshold: 'All Phases',
+    summary: 'Verifies the edge holds across Bull, Bear, and Ranging market slices—not just one lucky trend.',
+    method: 'Multi-Regime Slicing',
   },
   {
     num: '06',
-    title: 'Real Fees Included',
+    title: 'Microstructure Friction',
     threshold: 'Cost ≤ 10%',
-    summary: 'Deducts realistic spreads, commissions, and slippage so paper edge stays intact live.',
-    method: 'Friction Clearance',
+    summary: 'Forces roundtrip spread, fees, and slippage under 10% of stop distance so live costs don’t kill expectancy.',
+    method: 'Friction Floor',
   },
   {
     num: '07',
-    title: 'Noise Immunity',
+    title: 'Noise Jitter Resilience',
     threshold: '≥ 80% Held',
-    summary: 'Injects synthetic tick noise to ensure edge does not rely on fragile fill timing.',
-    method: 'Jitter Resilience',
+    summary: 'Injects synthetic price jitter to reject setups dependent on lucky micro-tick fills.',
+    method: 'Tick Perturbation',
   },
   {
     num: '08',
-    title: 'Steady Growth Curve',
+    title: 'Equity Linearity',
     threshold: 'R² ≥ 0.85',
-    summary: 'Demands smooth, repeatable compounding rather than erratic one-off outlier spikes.',
-    method: 'Equity Linearity',
+    summary: 'Requires smooth, repeatable compounding (K-Ratio ≥ 1.5) instead of erratic outlier spikes.',
+    method: 'Curve Linearity',
   },
 ];
 
 const outcomePillars = [
   {
-    eyebrow: 'MINIMUM STANDARD',
+    eyebrow: 'STEP 1 · DEFENSE',
     title: 'Stop bleeding capital',
-    body: 'Strict sizing, real cost gates, and emotion-free rules keep small mistakes from turning into blown accounts.',
+    body: 'Hard risk caps, real fee checks, and code-enforced rules eliminate emotional blowups.',
   },
   {
-    eyebrow: 'ZERO RISK TRIAL',
+    eyebrow: 'STEP 2 · PROOF',
     title: 'Paper-trade live first',
-    body: 'Let validated bots trade live market conditions in background paper mode before risking real money.',
+    body: 'Run approved bots on live feeds in paper mode; real execution stays locked behind an explicit NUJIN_LIVE_TRADING=1 interlock.',
   },
   {
-    eyebrow: 'FULL OWNERSHIP',
-    title: 'Open, local & free',
-    body: '100% open-source software running locally on CPU—no black boxes, paywalls, or upsells.',
+    eyebrow: 'STEP 3 · OWNERSHIP',
+    title: 'Open, local, yours',
+    body: '100% free and open-source on your own CPU. No black boxes, no subscriptions, no lock-in.',
   },
 ];
 

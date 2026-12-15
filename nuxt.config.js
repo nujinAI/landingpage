@@ -37,14 +37,14 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'NujinAI — Institutional Finance, Built for Everyone',
+      title: 'NujinAI — Markets Aren\'t a Casino. Trade With a Protocol.',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           hid: 'description',
           name: 'description',
-          content: 'NujinAI bridges the gap between everyday people and institutional finance with an open-source A-to-Z AI framework for protecting and growing capital.',
+          content: 'Markets aren\'t a casino. NujinAI is a free, open-source A-to-Z trading protocol that turns any AI agent into a disciplined quant researcher to protect capital first and grow verified edges.',
         },
       ],
       link: [

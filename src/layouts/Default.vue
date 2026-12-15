@@ -22,7 +22,7 @@
               </span>
             </a>
             <p class="text-sm leading-relaxed" :class="isDark ? 'text-slate-400' : 'text-slate-600'">
-              Accessible institutional finance as an open-source A-to-Z framework. Built to protect capital first and make financial freedom reachable.
+              Markets aren&rsquo;t a casino. An open-source A-to-Z trading protocol built to protect capital first and make disciplined finance accessible to everyone.
             </p>
           </div>
 

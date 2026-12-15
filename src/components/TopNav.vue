@@ -113,10 +113,10 @@ const themeLabel = computed(() => {
 });
 
 const navLinks = [
-  { label: 'Why NujinAI', href: '#gap' },
-  { label: 'Simple to Use', href: '#surface' },
+  { label: 'The Gap', href: '#gap' },
+  { label: 'How It Works', href: '#surface' },
   { label: 'Under the Hood', href: '#engine' },
-  { label: '8 Safeguards', href: '#gates' },
+  { label: '8 Gates', href: '#gates' },
   { label: 'Outcome', href: '#outcome' },
   { label: 'Start', href: '#start' },
 ];
