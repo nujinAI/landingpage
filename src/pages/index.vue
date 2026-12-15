@@ -28,11 +28,11 @@
       <section
         id="vision"
         :ref="(el) => setSectionRef(0, el)"
-        class="min-h-screen flex items-center pt-28 pb-20 px-6 sm:px-10"
+        class="min-h-screen flex items-center pt-24 pb-20 px-6 sm:px-10"
         :class="sectionIsDark(0) ? 'text-slate-100' : 'text-slate-900'"
       >
-        <div class="max-w-7xl mx-auto w-full">
-          <div class="max-w-2xl space-y-7 pt-24 lg:pt-0">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
+          <div class="lg:col-span-5 space-y-6 pt-8 lg:pt-0">
             <div
               class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full text-xs font-mono tracking-wide border"
               :class="sectionIsDark(0)
@@ -44,7 +44,7 @@
             </div>
 
             <h1
-              class="font-display font-extrabold tracking-tight leading-[1.04] text-4xl sm:text-6xl lg:text-7xl"
+              class="font-display font-extrabold tracking-tight leading-[1.04] text-4xl sm:text-5xl xl:text-6xl"
               :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'"
             >
               Markets aren&rsquo;t a casino.
@@ -54,7 +54,7 @@
             </h1>
 
             <p
-              class="text-base sm:text-xl leading-relaxed max-w-xl"
+              class="text-base sm:text-lg leading-relaxed max-w-xl"
               :class="sectionIsDark(0) ? 'text-slate-300' : 'text-slate-600'"
             >
               Most people lose money trading because they&rsquo;re guessing&mdash;not because markets are unbeatable.
@@ -62,10 +62,10 @@
               turns any AI agent into an A-to-Z trading system that builds an edge, stress-tests every strategy, and executes and monitors the trading bot for you.
             </p>
 
-            <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <div class="flex flex-wrap items-center gap-3 pt-1">
               <a
                 href="#start"
-                class="px-7 py-3.5 rounded-full font-semibold text-sm sm:text-base text-white nujin-gradient-bg inline-flex items-center gap-2 hover:-translate-y-0.5"
+                class="px-6 py-3 rounded-full font-semibold text-sm sm:text-base text-white nujin-gradient-bg inline-flex items-center gap-2 hover:-translate-y-0.5"
               >
                 <span>Start in 60 seconds</span>
                 <span aria-hidden="true">&rarr;</span>
@@ -73,7 +73,7 @@
 
               <a
                 href="#gap"
-                class="px-6 py-3.5 rounded-full font-semibold text-sm sm:text-base transition inline-flex items-center gap-2"
+                class="px-5 py-3 rounded-full font-semibold text-sm sm:text-base transition inline-flex items-center gap-2"
                 :class="sectionIsDark(0)
                   ? 'glass-surface-dark text-white hover:bg-white/10'
                   : 'glass-surface-light text-slate-900 hover:bg-white'"
@@ -85,14 +85,14 @@
                 href="https://github.com/nujinAI/nujinSkills"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="px-4 py-3 text-sm font-medium transition underline underline-offset-4"
+                class="px-3 py-2.5 text-sm font-medium transition underline underline-offset-4"
                 :class="sectionIsDark(0) ? 'text-slate-400 hover:text-white' : 'text-slate-500 hover:text-slate-900'"
               >
                 Explore GitHub
               </a>
             </div>
 
-            <div class="pt-4 flex flex-col sm:flex-row sm:items-center gap-4 text-xs">
+            <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 text-xs">
               <span
                 class="inline-flex items-center gap-2 font-mono uppercase tracking-wider"
                 :class="sectionIsDark(0) ? 'text-slate-400' : 'text-slate-500'"
@@ -104,6 +104,11 @@
                 Open-source research &amp; education &mdash; not financial advice.
               </span>
             </div>
+          </div>
+
+          <!-- Right Column: Interactive Split-Screen AI Agent & Strategy Report Demo -->
+          <div class="lg:col-span-7">
+            <HeroAgentDemo :is-dark="sectionIsDark(0)" />
           </div>
         </div>
       </section>

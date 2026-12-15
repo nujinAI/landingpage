@@ -871,7 +871,7 @@ function animateFrame (timestamp) {
   const w6 = computeActWeight(smoothedT, 5 / 6, 0.15);
   const w7 = computeActWeight(smoothedT, 1.00, 0.17);
 
-  const globeVisible = updateGlobeTransform(w1, w7);
+  const globeVisible = updateGlobeTransform(0, w7);
   if (globeInstance && globeVisible) {
     if (!reducedMotion) {
       globePhi += dt * 0.18;
@@ -902,7 +902,6 @@ function animateFrame (timestamp) {
 
   if (ctx2d) {
     ctx2d.clearRect(0, 0, viewW, viewH);
-    drawAct1Orbits(ctx2d, w1);
     drawAct2Gap(ctx2d, w2);
     drawAct3Surface(ctx2d, w3);
     drawAct4Engine(ctx2d, w4);
