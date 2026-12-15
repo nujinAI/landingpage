@@ -682,7 +682,7 @@
                   Ask in plain English and run live paper trading in the background (even auto-restarting after reboots) before touching real capital.
                 </p>
                 <div class="p-3 rounded-xl bg-slate-950 text-cyan-300 font-mono text-[11px] italic">
-                  &ldquo;Let&rsquo;s set up my trader profile, study Gold, and paper-trade a strategy under 2.5% max drawdown.&rdquo;
+                  &ldquo;Make me a prop-firm day-trading strategy for Gold with a 3% max drawdown to pass challenges.&rdquo;
                 </div>
               </div>
             </div>
@@ -1006,32 +1006,32 @@ function updateScrollTracking () {
 const activeGoalIndex = ref(0);
 const goalPresets = [
   {
-    label: 'Prop-Firm Day Trading',
-    prompt: 'Study Gold (XAUUSD) across recent months and weeks, build a day-trading strategy under a 2.5% max drawdown, and start it in paper mode.',
+    label: 'Prop-Firm Trading',
+    prompt: 'Make me a prop-firm day-trading strategy for Gold with a 3% max drawdown to pass challenges.',
     specs: [
       { label: 'Timeframe', value: '5m – 15m' },
-      { label: 'Risk Cap', value: 'Max 2.5% DD' },
+      { label: 'Risk Cap', value: 'Max 3% DD' },
       { label: 'Costs', value: 'Fees & Slippage' },
       { label: 'Mode', value: 'Paper First' },
     ],
   },
   {
-    label: 'Hands-Off Swing',
-    prompt: 'Learn my risk profile, find repeatable multi-day setups on major indices, and only trade when conditions hold across market cycles.',
+    label: 'Swing Cashflow Machine',
+    prompt: 'Make me a Bitcoin strategy to generate monthly cashflow.',
     specs: [
+      { label: 'Asset', value: 'BTCUSDT' },
       { label: 'Timeframe', value: '4h – 1D' },
-      { label: 'Stops', value: 'Dynamic Ratchet' },
-      { label: 'Regimes', value: 'Bull / Bear / Flat' },
+      { label: 'Fee Filter', value: 'Cost ≤ 10% Stop' },
       { label: 'Mode', value: 'Paper First' },
     ],
   },
   {
-    label: 'Crypto Systematic',
-    prompt: 'Profile BTCUSDT across timeframes, keep only setups that easily clear exchange fees, and battle-test before deploying.',
+    label: 'Investment Plan',
+    prompt: 'Make me an investment portfolio to generate long-term wealth.',
     specs: [
-      { label: 'Timeframe', value: '15m – 1h' },
-      { label: 'Fee Filter', value: 'Cost ≤ 10% Stop' },
-      { label: 'Stress', value: '8 Cynic Gates' },
+      { label: 'Horizon', value: 'Multi-Month' },
+      { label: 'Allocation', value: 'Multi-Market' },
+      { label: 'Regimes', value: 'Bull / Bear / Flat' },
       { label: 'Mode', value: 'Paper First' },
     ],
   },
