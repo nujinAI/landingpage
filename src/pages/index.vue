@@ -59,7 +59,7 @@
             >
               Most people lose money trading because they&rsquo;re guessing&mdash;not because markets are unbeatable.
               <strong :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'">NujinAI</strong>
-              turns any AI agent into an A-to-Z trading system that learns your rules, builds real strategies, stress-tests them ruthlessly, and protects your capital first.
+              turns any AI agent into an A-to-Z trading system that builds an edge, stress-tests every strategy, and executes and monitors the trading bot for you.
             </p>
 
             <div class="flex flex-wrap items-center gap-3.5 pt-2">
