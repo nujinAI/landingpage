@@ -55,9 +55,7 @@
               nujinAgent
             </a>
             <a
-              href="https://github.com/christonomous/CodeCapitalFreedom"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#book"
               class="px-3.5 py-2 rounded-full border transition-colors"
               :class="isDark ? 'border-white/10 hover:border-white/30 text-slate-200' : 'border-slate-900/10 hover:border-slate-900/30 text-slate-800'"
             >

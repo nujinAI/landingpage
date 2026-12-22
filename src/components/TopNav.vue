@@ -119,5 +119,6 @@ const navLinks = [
   { label: '8 Gates', href: '#gates' },
   { label: 'Outcome', href: '#outcome' },
   { label: 'Start', href: '#start' },
+  { label: 'The Book', href: '#book' },
 ];
 </script>

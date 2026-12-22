@@ -90,6 +90,14 @@
               >
                 Explore GitHub
               </a>
+
+              <a
+                href="#book"
+                class="px-3 py-2.5 text-sm font-medium transition underline underline-offset-4"
+                :class="sectionIsDark(0) ? 'text-emerald-300 hover:text-emerald-200' : 'text-emerald-700 hover:text-emerald-900'"
+              >
+                Read the Why
+              </a>
             </div>
 
             <div class="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 text-xs">
@@ -780,6 +788,109 @@
           </div>
         </div>
 
+        <!-- Featured Open Book Showcase -->
+        <div id="book" class="max-w-4xl mx-auto w-full scroll-mt-24">
+          <div
+            class="p-7 sm:p-10 rounded-3xl nujin-gradient-border space-y-5 text-left"
+            :class="sectionIsDark(6) ? 'glass-surface-dark' : 'glass-surface-light'"
+          >
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-mono uppercase tracking-[0.18em] nujin-gradient-text font-semibold">
+                The Why Behind NujinAI &middot; Open Book v1.0
+              </span>
+              <span
+                class="text-[11px] font-mono px-2.5 py-0.5 rounded-full border"
+                :class="sectionIsDark(6) ? 'border-white/15 text-slate-300' : 'border-slate-900/15 text-slate-600'"
+              >
+                Free PDF &middot; CC BY-NC-SA 4.0 &middot; EN &amp; DE
+              </span>
+            </div>
+
+            <div>
+              <h2
+                class="font-display font-bold tracking-tight text-3xl sm:text-4xl leading-[1.1]"
+                :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
+              >
+                Code, Capital &amp; Freedom
+              </h2>
+              <p
+                class="mt-1.5 text-base sm:text-lg font-medium"
+                :class="sectionIsDark(6) ? 'text-emerald-300' : 'text-emerald-700'"
+              >
+                Financial Sovereignty in the Age of AI
+              </p>
+            </div>
+
+            <p
+              class="text-sm sm:text-base leading-relaxed"
+              :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
+            >
+              Open research and education on financial sovereignty in a K-shaped AI economy &mdash; challenging how we think about money, markets, and participation. Inside: honest math instead of fairy-tale returns, why retail gets trapped, the physics of money, and how open code, disciplined risk management, and global capital markets actually work.
+            </p>
+
+            <!-- Direct 1-Click PDF Downloads -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="https://github.com/christonomous/CodeCapitalFreedom/releases/download/v1.0/Code_Capital_Freedom_v1.0_EN.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-6 py-3 rounded-full font-semibold text-sm text-white nujin-gradient-bg inline-flex items-center gap-2 hover:-translate-y-0.5 transition"
+              >
+                <span>Download PDF (English)</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+              <a
+                href="https://github.com/christonomous/CodeCapitalFreedom/releases/download/v1.0/Code_Kapital_Freiheit_v1.0_DE.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="px-6 py-3 rounded-full font-semibold text-sm border inline-flex items-center gap-2 transition"
+                :class="sectionIsDark(6)
+                  ? 'border-emerald-500/35 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20'
+                  : 'border-emerald-700/25 bg-emerald-500/10 text-emerald-800 hover:bg-emerald-500/15'"
+              >
+                <span>PDF herunterladen (Deutsch)</span>
+                <span aria-hidden="true">&darr;</span>
+              </a>
+            </div>
+
+            <!-- Read Online & Open-Book Contributing Invitation -->
+            <div
+              class="pt-4 border-t flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm font-medium"
+              :class="sectionIsDark(6) ? 'border-white/10' : 'border-slate-900/10'"
+            >
+              <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+                <a
+                  href="https://github.com/christonomous/CodeCapitalFreedom/blob/main/en/00_table_of_contents.md"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline underline-offset-4 transition"
+                  :class="sectionIsDark(6) ? 'text-slate-300 hover:text-white' : 'text-slate-700 hover:text-slate-950'"
+                >
+                  Read Online (EN)
+                </a>
+                <a
+                  href="https://github.com/christonomous/CodeCapitalFreedom/blob/main/de/00_inhaltsverzeichnis.md"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="underline underline-offset-4 transition"
+                  :class="sectionIsDark(6) ? 'text-slate-300 hover:text-white' : 'text-slate-700 hover:text-slate-950'"
+                >
+                  Online lesen (DE)
+                </a>
+              </div>
+              <a
+                href="https://github.com/christonomous/CodeCapitalFreedom/blob/main/CONTRIBUTING.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline underline-offset-4 font-semibold transition"
+                :class="sectionIsDark(6) ? 'text-emerald-400 hover:text-emerald-300' : 'text-emerald-700 hover:text-emerald-900'"
+              >
+                Contribute on GitHub &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+
         <!-- Community, Book & Dynamic Contributors -->
         <div id="community" class="max-w-5xl mx-auto w-full space-y-10">
           <div
@@ -911,6 +1022,7 @@ const scrollProgress = ref(0);
 const storyProgress = ref(0);
 const gapSubProgress = ref(0);
 const activeChapter = ref(0);
+const bookCoverLang = ref('en');
 
 function setSectionRef (index, el) {
   if (el) {
