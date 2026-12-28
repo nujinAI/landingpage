@@ -47,9 +47,9 @@
               class="font-display font-extrabold tracking-tight leading-[1.04] text-4xl sm:text-5xl xl:text-6xl"
               :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'"
             >
-              Markets aren&rsquo;t a casino.
+              The world&rsquo;s first A-to-Z trading protocol
               <span class="block nujin-gradient-text mt-1">
-                You just need a protocol.
+                for your AI agent.
               </span>
             </h1>
 
@@ -57,7 +57,7 @@
               class="text-base sm:text-lg leading-relaxed max-w-xl"
               :class="sectionIsDark(0) ? 'text-slate-300' : 'text-slate-600'"
             >
-              Most people lose money trading because they&rsquo;re guessing&mdash;not because markets are unbeatable.
+              Most people lose money trading because they lack a real process, not because markets are unbeatable.
               <strong :class="sectionIsDark(0) ? 'text-white' : 'text-slate-950'">NujinAI</strong>
               turns any AI agent into an A-to-Z trading system that builds an edge, stress-tests every strategy, and executes and monitors the trading bot for you.
             </p>
@@ -109,7 +109,7 @@
                 Scroll through the protocol
               </span>
               <span :class="sectionIsDark(0) ? 'text-slate-500' : 'text-slate-400'">
-                Open-source research &amp; education &mdash; not financial advice.
+                Open-source research &amp; education. Not financial advice.
               </span>
             </div>
           </div>
@@ -144,7 +144,7 @@
               class="text-base sm:text-lg leading-relaxed"
               :class="sectionIsDark(1) ? 'text-slate-300' : 'text-slate-600'"
             >
-              You&rsquo;re trading the same markets as hedge funds&mdash;without their safety rails. Here is the difference between guessing and running a real protocol.
+              You&rsquo;re trading the same markets as hedge funds, without their safety rails. Here is the difference between guessing and running a real protocol.
             </p>
           </div>
 
@@ -176,7 +176,7 @@
                 <li>&bull; Chasing lines and indicators that only look obvious in hindsight.</li>
                 <li>&bull; Ignoring spreads, fees, and slippage until they quietly bleed the account.</li>
                 <li>&bull; Sizing up after a win, revenge-trading after a loss.</li>
-                <li>&bull; Testing on the same data you tuned on&mdash;so it looks great yesterday and breaks tomorrow.</li>
+                <li>&bull; Testing on the same data you tuned on, so it looks great yesterday and breaks tomorrow.</li>
               </ul>
             </div>
           </div>
@@ -205,7 +205,7 @@
               >
                 <li>&bull; Your risk limits are locked in code before a single trade is ever explored.</li>
                 <li>&bull; Real fees, spreads, and slippage are baked into every simulation.</li>
-                <li>&bull; Every idea faces unseen future data and 8 brutal stress tests&mdash;fragile ones get killed automatically.</li>
+                <li>&bull; Every idea faces unseen future data and 8 brutal stress tests. Fragile ones get killed automatically.</li>
                 <li>&bull; Live paper trading runs first. Protect capital as the floor; grow verified edges from there.</li>
               </ul>
             </div>
@@ -231,7 +231,7 @@
                 <span class="block nujin-gradient-text mt-1">The agent runs the process.</span>
               </h2>
               <p class="text-base sm:text-lg leading-relaxed text-slate-600">
-                You don&rsquo;t need to code, know quant math, or even like trading. On first run, NujinAI interviews you about your goals and risk limits&mdash;then handles research, testing, and paper trading from plain English.
+                You don&rsquo;t need to code, know quant math, or even like trading. On first run, NujinAI interviews you about your goals and risk limits, then handles research, testing, and paper trading from plain English.
               </p>
             </div>
 
@@ -298,7 +298,7 @@
                 <span class="block nujin-gradient-text mt-1">Institutional underneath.</span>
               </h2>
               <p class="text-base sm:text-lg leading-relaxed text-slate-300">
-                Behind the plain-English interface runs a strict 3-pillar quant pipeline&mdash;combining causal feature engineering, blind out-of-sample isolation, and automated failure autopsies.
+                Behind the plain-English interface runs a strict 3-pillar quant pipeline combining causal feature engineering, blind out-of-sample isolation, and automated failure autopsies.
               </p>
             </div>
 
@@ -409,7 +409,7 @@
                 class="text-base sm:text-lg leading-relaxed"
                 :class="sectionIsDark(5) ? 'text-slate-300' : 'text-slate-600'"
               >
-                No &ldquo;get rich quick&rdquo; promises. NujinAI gives you a repeatable protocol built to stop you from losing money first&mdash;and systematically grow verified edges over time.
+                No &ldquo;get rich quick&rdquo; promises. NujinAI gives you a repeatable protocol built to stop you from losing money first, and systematically grow verified edges over time.
               </p>
             </div>
 
@@ -706,7 +706,7 @@
 
             <div class="text-xs flex flex-wrap items-center justify-between gap-3 pt-2 border-t" :class="sectionIsDark(6) ? 'border-white/10 text-slate-400' : 'border-slate-900/10 text-slate-500'">
               <span>
-                Rolling updates multiple times a week &mdash;
+                Rolling updates multiple times a week.
                 <a
                   href="https://github.com/nujinAI/nujinSkills"
                   target="_blank"
@@ -1037,7 +1037,7 @@ const engineStages = [
     tag: 'Trader & Market Profile',
     title: 'Learns your rules & market physics',
     description: 'Captures your drawdown ceiling, broker limits, and sessions in trader_profile.md, then studies candidate markets across Months → Weeks → Recent Tape into a compounding market_journal.md.',
-    guarantee: 'Fractional risk sizing — zero hardcoded lots',
+    guarantee: 'Fractional risk sizing · zero hardcoded lots',
   },
   {
     step: 'STAGE 02',
@@ -1050,14 +1050,14 @@ const engineStages = [
     step: 'STAGE 03',
     tag: 'Trade-Management First',
     title: 'Causal primitives & structural exits',
-    description: 'Signal-agnostic—201 TA-Lib indicators, causal market structure, 103-coordinate feature basis, or custom plugins—paired with structural invalidation, dynamic stop ratcheting, and EOD exits.',
+    description: 'Signal-agnostic (201 TA-Lib indicators, causal market structure, 103-coordinate feature basis, or custom plugins), paired with structural invalidation, dynamic stop ratcheting, and EOD exits.',
     guarantee: 'Runs 100% locally on standard CPU',
   },
   {
     step: 'STAGE 04',
     tag: 'Auto-Autopsy Loop',
     title: 'Rejects fast, learns automatically',
-    description: 'When a strategy fails any gate, the engine runs an In-Sample autopsy to diagnose why, logs the lesson to your market journal, and refines—without ever peeking at Blind OOS.',
+    description: 'When a strategy fails any gate, the engine runs an In-Sample autopsy to diagnose why, logs the lesson to your market journal, and refines without ever peeking at Blind OOS.',
     guarantee: 'Verbatim audit logs · zero silent fallbacks',
   },
 ];
@@ -1095,7 +1095,7 @@ const stressGates = [
     num: '05',
     title: 'Regime Survival',
     threshold: 'All Phases',
-    summary: 'Verifies the edge holds across Bull, Bear, and Ranging market slices—not just one lucky trend.',
+    summary: 'Verifies the edge holds across Bull, Bear, and Ranging market slices, not just one lucky trend.',
     method: 'Multi-Regime Slicing',
   },
   {

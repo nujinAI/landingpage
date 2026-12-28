@@ -22,7 +22,7 @@
               </span>
             </a>
             <p class="text-sm leading-relaxed" :class="isDark ? 'text-slate-400' : 'text-slate-600'">
-              Markets aren&rsquo;t a casino. An open-source A-to-Z trading protocol built to protect capital first and make disciplined finance accessible to everyone.
+              The world&rsquo;s first open-source A-to-Z trading protocol for your AI agent. Built to protect capital first and make disciplined finance accessible to everyone.
             </p>
           </div>
 
@@ -88,7 +88,7 @@
         >
           <p class="max-w-2xl leading-relaxed">
             <strong :class="isDark ? 'text-slate-300' : 'text-slate-700'">Research &amp; Educational Notice:</strong>
-            NujinAI is an early-stage open-source software framework provided for educational and research purposes only—not financial or investment advice. Trading carries substantial risk of loss.
+            NujinAI is an early-stage open-source software framework provided for educational and research purposes only, not financial or investment advice. Trading carries substantial risk of loss.
           </p>
           <p class="shrink-0">
             &copy; {{ new Date().getFullYear() }} NujinAI &middot; Open Source
