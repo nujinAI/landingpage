@@ -302,7 +302,7 @@
               </p>
             </div>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="grid grid-cols-1 gap-4">
               <div
                 v-for="stage in engineStages"
                 :key="stage.step"
@@ -1033,32 +1033,25 @@ const activeGoal = computed(() => goalPresets[activeGoalIndex.value]);
 
 const engineStages = [
   {
-    step: 'STAGE 01',
-    tag: 'Trader & Market Profile',
-    title: 'Learns your rules & market physics',
-    description: 'Captures your drawdown ceiling, broker limits, and sessions in trader_profile.md, then studies candidate markets across Months → Weeks → Recent Tape into a compounding market_journal.md.',
-    guarantee: 'Fractional risk sizing · zero hardcoded lots',
+    step: 'PILLAR 01',
+    tag: 'Quant Research & Edge',
+    title: 'Heavy-lifting market analysis',
+    description: 'Learns your risk rules (trader_profile.md), profiles markets across Months → Weeks → Recent Tape (market_journal.md), and builds causal edges using 201 TA-Lib indicators, market structure, or 103-coordinate features paired with structural exits and dynamic stop ratcheting.',
+    guarantee: 'Runs 100% locally on CPU · fractional risk sizing',
   },
   {
-    step: 'STAGE 02',
-    tag: '66.7 / 33.3 Blind Split',
-    title: 'Strict causality & sealed Blind OOS',
-    description: 'Research stays locked to the first 66.7% In-Sample slice. A prefix-invariance pre-flight catches lookahead bias before the untouched 33.3% Blind Out-of-Sample exam is ever opened.',
+    step: 'PILLAR 02',
+    tag: 'Blind OOS & Autopsy',
+    title: 'Adversarial stress-testing',
+    description: 'Seals the final 33.3% of history as untouched Blind Out-of-Sample, runs zero-lookahead pre-flight and all 8 Cynic Gates, and triggers an automated In-Sample autopsy on rejected ideas so every failure feeds back into your market journal.',
     guarantee: 'Zero lookahead · 5-slice sub-era invariance',
   },
   {
-    step: 'STAGE 03',
-    tag: 'Trade-Management First',
-    title: 'Causal primitives & structural exits',
-    description: 'Signal-agnostic (201 TA-Lib indicators, causal market structure, 103-coordinate feature basis, or custom plugins), paired with structural invalidation, dynamic stop ratcheting, and EOD exits.',
-    guarantee: 'Runs 100% locally on standard CPU',
-  },
-  {
-    step: 'STAGE 04',
-    tag: 'Auto-Autopsy Loop',
-    title: 'Rejects fast, learns automatically',
-    description: 'When a strategy fails any gate, the engine runs an In-Sample autopsy to diagnose why, logs the lesson to your market journal, and refines without ever peeking at Blind OOS.',
-    guarantee: 'Verbatim audit logs · zero silent fallbacks',
+    step: 'PILLAR 03',
+    tag: 'Paper-First Bot Ops',
+    title: 'Safe execution & monitoring',
+    description: 'Deploys approved strategies to live paper trading first, then deploys, manages, and monitors your trading bots automatically with full audit transparency.',
+    guarantee: 'Paper-first safety · zero silent fallbacks',
   },
 ];
 
@@ -1130,7 +1123,7 @@ const outcomePillars = [
   {
     eyebrow: 'STEP 2 · PROOF',
     title: 'Paper-trade live first',
-    body: 'Run approved bots on live feeds in paper mode; real execution stays locked behind an explicit NUJIN_LIVE_TRADING=1 interlock.',
+    body: 'Run approved bots on live feeds in paper mode before you ever choose to risk real capital.',
   },
   {
     eyebrow: 'STEP 3 · OWNERSHIP',
