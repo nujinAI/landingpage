@@ -868,17 +868,6 @@
               >
                 Star on GitHub
               </a>
-              <a
-                href="https://github.com/christonomous/CodeCapitalFreedom"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="px-6 py-3.5 rounded-full font-semibold text-sm border transition"
-                :class="sectionIsDark(6)
-                  ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-300 hover:bg-emerald-500/20'
-                  : 'border-emerald-700/25 bg-emerald-500/10 text-emerald-800 hover:bg-emerald-500/15'"
-              >
-                Read the Book: Code, Capital &amp; Freedom &rarr;
-              </a>
             </div>
           </div>
         </div>
