@@ -498,81 +498,15 @@
         </div>
       </section>
 
-      <!-- ACT 7: ECOSYSTEM, QUICK START & COMMUNITY -->
+      <!-- ACT 7: QUICK START & COMMUNITY -->
       <section
-        id="ecosystem"
+        id="start"
         :ref="(el) => setSectionRef(6, el)"
-        class="py-28 px-6 sm:px-10 space-y-24"
+        class="py-28 px-6 sm:px-10 space-y-20 scroll-mt-16"
         :class="sectionIsDark(6) ? 'text-slate-100' : 'text-slate-900'"
       >
-        <!-- Ecosystem Horizon -->
-        <div class="max-w-6xl mx-auto w-full space-y-12">
-          <div class="max-w-2xl mx-auto text-center space-y-4">
-            <span class="text-xs font-mono uppercase tracking-[0.2em] nujin-gradient-text font-semibold">
-              06 &middot; The Ecosystem
-            </span>
-            <h2
-              class="font-display font-bold tracking-tight text-3xl sm:text-5xl lg:text-6xl leading-[1.08]"
-              :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
-            >
-              One engine. Five horizons.
-            </h2>
-            <p
-              class="text-base sm:text-lg leading-relaxed"
-              :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
-            >
-              Start with a universal skill in your AI agent today&mdash;scaling toward a dedicated agent, desktop cockpit, hardened OS, and portable hardware.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            <component
-              :is="product.url ? 'a' : 'div'"
-              v-for="product in ecosystemProducts"
-              :key="product.name"
-              :href="product.url || undefined"
-              :target="product.url ? '_blank' : undefined"
-              :rel="product.url ? 'noopener noreferrer' : undefined"
-              class="p-6 rounded-3xl flex flex-col justify-between gap-6 transition"
-              :class="[
-                sectionIsDark(6) ? 'glass-surface-dark' : 'glass-surface-light',
-                product.active ? 'nujin-gradient-border hover:-translate-y-1' : 'opacity-90'
-              ]"
-            >
-              <div class="space-y-3">
-                <div class="flex items-center justify-between gap-2">
-                  <span
-                    class="text-[11px] font-mono px-2.5 py-1 rounded-full font-semibold"
-                    :class="product.active
-                      ? 'nujin-gradient-bg text-white'
-                      : (sectionIsDark(6) ? 'bg-white/10 text-slate-300' : 'bg-slate-900/10 text-slate-600')"
-                  >
-                    {{ product.status }}
-                  </span>
-                </div>
-                <h3
-                  class="font-mono font-bold text-lg"
-                  :class="sectionIsDark(6) ? 'text-white' : 'text-slate-950'"
-                >
-                  {{ product.name }}
-                </h3>
-                <p
-                  class="text-xs sm:text-sm leading-relaxed"
-                  :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
-                >
-                  {{ product.description }}
-                </p>
-              </div>
-              <div class="text-xs font-mono flex items-center justify-between pt-2 border-t" :class="sectionIsDark(6) ? 'border-white/10 text-slate-400' : 'border-slate-900/10 text-slate-500'">
-                <span>{{ product.platform }}</span>
-                <span v-if="product.url" class="nujin-gradient-text font-semibold">GitHub &rarr;</span>
-              </div>
-            </component>
-          </div>
-        </div>
-
         <!-- Start in 60 Seconds -->
-        <div id="start" class="max-w-6xl mx-auto w-full scroll-mt-24">
+        <div class="max-w-6xl mx-auto w-full">
           <div
             class="p-7 sm:p-10 rounded-3xl space-y-8"
             :class="sectionIsDark(6) ? 'glass-surface-dark' : 'glass-surface-light'"
@@ -891,8 +825,8 @@
           </div>
         </div>
 
-        <!-- Community, Book & Dynamic Contributors -->
-        <div id="community" class="max-w-5xl mx-auto w-full space-y-10">
+        <!-- Community & Book -->
+        <div id="community" class="max-w-5xl mx-auto w-full">
           <div
             class="p-8 sm:p-12 rounded-3xl nujin-gradient-border space-y-6 text-center"
             :class="sectionIsDark(6) ? 'glass-surface-dark' : 'glass-surface-light'"
@@ -910,7 +844,7 @@
               class="text-sm sm:text-base max-w-2xl mx-auto leading-relaxed"
               :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
             >
-              No courses. No paywalls. No upsells. Just an open-source protocol built with the community&mdash;every merged contributor is credited below.
+              No courses. No paywalls. No upsells. Just an open-source protocol built for everyone.
             </p>
 
             <div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
@@ -947,53 +881,6 @@
               </a>
             </div>
           </div>
-
-          <!-- Contributors Bar -->
-          <div
-            class="p-6 rounded-3xl text-center space-y-4"
-            :class="sectionIsDark(6) ? 'glass-surface-dark' : 'glass-surface-light'"
-          >
-            <div class="text-xs font-mono uppercase tracking-[0.2em] nujin-gradient-text font-semibold">
-              Contributors
-            </div>
-
-            <div v-if="contributors.length" class="flex flex-wrap items-center justify-center gap-2.5">
-              <a
-                v-for="c in contributors"
-                :key="c.login"
-                :href="c.html_url"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border text-xs font-mono transition"
-                :class="sectionIsDark(6)
-                  ? 'border-white/10 bg-white/5 text-slate-200 hover:border-white/30'
-                  : 'border-slate-900/10 bg-white/80 text-slate-800 hover:border-slate-900/30'"
-              >
-                <img
-                  :src="c.avatar_url"
-                  :alt="c.login"
-                  class="w-5 h-5 rounded-full object-cover"
-                  loading="lazy"
-                />
-                <span>@{{ c.login }}</span>
-              </a>
-            </div>
-
-            <p class="text-xs" :class="sectionIsDark(6) ? 'text-slate-400' : 'text-slate-500'">
-              {{ contributors.length ? 'Want to build with us?' : 'Built openly with the community —' }}
-              read
-              <a
-                href="https://github.com/nujinAI/nujinSkills/blob/main/CONTRIBUTING.md"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="underline underline-offset-4 font-medium"
-                :class="sectionIsDark(6) ? 'text-emerald-400' : 'text-emerald-700'"
-              >
-                CONTRIBUTING.md
-              </a>
-              to get started.
-            </p>
-          </div>
         </div>
       </section>
     </main>
@@ -1014,7 +901,7 @@ const chapters = [
   { id: 'engine', label: '04 · Under the Hood' },
   { id: 'gates', label: '05 · 8 Safeguards' },
   { id: 'outcome', label: '06 · Outcome' },
-  { id: 'ecosystem', label: '07 · Ecosystem' },
+  { id: 'start', label: '07 · Get Started' },
 ];
 
 const sectionRefs = [];
@@ -1263,49 +1150,6 @@ const outcomePillars = [
   },
 ];
 
-const ecosystemProducts = [
-  {
-    name: 'nujinSkill',
-    status: 'Available Now',
-    active: true,
-    platform: 'Universal Agent Skill',
-    url: 'https://github.com/nujinAI/nujinSkills',
-    description: 'Drop-in quant research, 8-gate audit, and execution engine compatible with modern AI coding agents.',
-  },
-  {
-    name: 'nujinAgent',
-    status: 'Available Now',
-    active: true,
-    platform: 'CLI & Built-in WebUI',
-    url: 'https://github.com/nujinAI/nujinAgent',
-    description: 'Dedicated autonomous agent with nujinSkill preinstalled for continuous research and self-auditing.',
-  },
-  {
-    name: 'nujinDesktop',
-    status: 'In Development',
-    active: false,
-    platform: 'macOS · Linux · Windows',
-    url: null,
-    description: 'Native institutional cockpit for real-time strategy visuals, stress diagnostics, and multi-broker control.',
-  },
-  {
-    name: 'nujinOS',
-    status: 'Roadmap',
-    active: false,
-    platform: 'Hardened Linux Distro',
-    url: null,
-    description: 'Specialized Linux environment tuned for deterministic autonomous agents and sandboxed execution.',
-  },
-  {
-    name: 'nujinPhone',
-    status: 'Concept',
-    active: false,
-    platform: 'Portable Terminal',
-    url: null,
-    description: 'Dedicated handheld device running local quant models with hardware-secured execution keys.',
-  },
-];
-
 // Quick Start tabs & clipboard
 const installTab = ref('skill');
 const copiedCmd = ref(null);
@@ -1321,54 +1165,10 @@ function copyCommand (cmd) {
   }, 1800);
 }
 
-// Dynamic GitHub Contributors
-const CONTRIBUTOR_REPOS = ['nujinAI/nujinSkills', 'nujinAI/nujinAgent'];
-const contributors = ref([]);
-
-async function fetchContributors () {
-  try {
-    const byLogin = new Map();
-    await Promise.all(
-      CONTRIBUTOR_REPOS.map(async (repo) => {
-        const res = await fetch(`https://api.github.com/repos/${repo}/contributors?per_page=100`);
-        if (!res.ok) {
-          return;
-        }
-        const list = await res.json();
-        if (!Array.isArray(list)) {
-          return;
-        }
-        for (const c of list) {
-          if (!c?.login || c.type === 'Bot') {
-            continue;
-          }
-          const prev = byLogin.get(c.login);
-          if (prev) {
-            prev.contributions += c.contributions || 0;
-          } else {
-            byLogin.set(c.login, {
-              login: c.login,
-              avatar_url: c.avatar_url,
-              html_url: c.html_url,
-              contributions: c.contributions || 0,
-            });
-          }
-        }
-      }),
-    );
-    contributors.value = Array.from(byLogin.values()).sort(
-      (a, b) => b.contributions - a.contributions,
-    );
-  } catch {
-    // Graceful fallback when offline or rate-limited
-  }
-}
-
 onMounted(() => {
   updateScrollTracking();
   window.addEventListener('scroll', updateScrollTracking, { passive: true });
   window.addEventListener('resize', updateScrollTracking, { passive: true });
-  fetchContributors();
 });
 
 onBeforeUnmount(() => {
