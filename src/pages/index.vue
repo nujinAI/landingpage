@@ -447,7 +447,7 @@
                 class="text-base sm:text-lg italic leading-relaxed"
                 :class="sectionIsDark(5) ? 'text-slate-200' : 'text-slate-800'"
               >
-                &ldquo;Wealth should be a fundamental human right, not a privilege for the few. In an AI era and a K-shaped economy, finance should be accessible to everyone.&rdquo;
+                &ldquo;Wealth should be a fundamental human right. In an AI era and a K-shaped economy, finance should be accessible to everyone.&rdquo;
               </blockquote>
               <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
                 <div class="flex items-center gap-3.5">
