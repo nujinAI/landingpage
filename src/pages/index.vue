@@ -615,6 +615,12 @@
                     {{ agent }}
                   </span>
                 </div>
+                <p
+                  class="text-[11px] leading-relaxed"
+                  :class="sectionIsDark(6) ? 'text-slate-400' : 'text-slate-500'"
+                >
+                  Tip: If your agent doesn&rsquo;t auto-activate it, mention <span class="font-mono">nujinskills</span> (or <span class="font-mono">/nujinskills</span>) in your first prompt.
+                </p>
               </div>
 
               <div
@@ -626,11 +632,18 @@
                   class="text-xs leading-relaxed"
                   :class="sectionIsDark(6) ? 'text-slate-300' : 'text-slate-600'"
                 >
-                  Ask in plain English and run live paper trading in the background (even auto-restarting after reboots) before touching real capital.
+                  Ask in plain English to research, backtest, and stress-test your strategy before touching real capital.
                 </p>
                 <div class="p-3 rounded-xl bg-slate-950 text-cyan-300 font-mono text-[11px] italic">
                   &ldquo;Make me a prop-firm day-trading strategy for Gold with a 3% max drawdown to pass challenges.&rdquo;
                 </div>
+                <p
+                  class="text-[11px] leading-relaxed"
+                  :class="sectionIsDark(6) ? 'text-slate-400' : 'text-slate-500'"
+                >
+                  <span class="font-semibold" :class="sectionIsDark(6) ? 'text-slate-200' : 'text-slate-700'">To trigger signals &amp; trades:</span>
+                  once approved, explicitly ask your agent to <span class="font-semibold">run the bot in the background</span> while your device is on (and optionally auto-start on reboot).
+                </p>
               </div>
             </div>
 
